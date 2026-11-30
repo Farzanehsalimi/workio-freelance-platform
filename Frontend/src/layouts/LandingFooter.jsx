@@ -134,7 +134,7 @@ function LandingFooter() {
           href="https://farzanehsalimi.ir"
           className="text-orange/80 font-bold"
         >
-          فرزانه سلیمی
+          تیم نوا @1404
         </a>
       </p>
     </div>
